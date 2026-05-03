@@ -1,0 +1,7 @@
+{
+  "name": "WallAI - AI Wallpaper Studio",
+  "description": "Create stunning AI-generated wallpapers for any device. Explore a public feed, manage credits, and subscribe for premium features.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
